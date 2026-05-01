@@ -1,0 +1,10 @@
+state_dim: 45
+hidden_dim: 128
+action_dim: 5
+
+learning_rate: 0.0003
+gamma: 0.99
+clip_epsilon: 0.2
+
+episodes: 500
+batch_size: 64
